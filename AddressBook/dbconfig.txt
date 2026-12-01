@@ -1,0 +1,5 @@
+# Настройки подключения к SQL Server (вход под текущим пользователем Windows).
+# Строка 1: имя сервера (экземпляра). Строка 2: имя базы данных (необязательно).
+# Примеры имени сервера:  .\ADDRESSBOOK   localhost\ADDRESSBOOK   (localdb)\AddressBookDb
+localhost\SQL2022
+AddressBook
